@@ -1,4 +1,3 @@
-icon: fa-clipboard-list
 admin_pages:
     admin:
         view: audit_mr_admin
