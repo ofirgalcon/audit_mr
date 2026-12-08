@@ -19,6 +19,7 @@ class Audit_mr_controller extends Module_controller
 
     public function __construct()
     {
+        // Store module path
         $this->module_path = dirname(__FILE__);
     }
 
