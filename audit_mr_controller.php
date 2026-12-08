@@ -24,7 +24,6 @@ class Audit_mr_controller extends Module_controller
 
     public function index()
     {
-        $this->requireAdmin();
         echo "You've loaded the audit_mr module!";
     }
 
@@ -49,10 +48,10 @@ class Audit_mr_controller extends Module_controller
     }
 
     /**
-     * JSON page for the admin DataTable. Admins only.
+     * Retrieve adming data in json format for admin page
      *
-     * @return void
-     */
+     * @author tuxudo
+     **/
     public function get_data_admin()
     {
         $this->requireAdmin();

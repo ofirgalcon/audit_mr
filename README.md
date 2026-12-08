@@ -3,7 +3,7 @@ Audit_MR Module
 
 Unofficial module. Login, logout, failed login, and unauthorized attempts are written from core auth code. The Login Audit page is in the Admin menu and opens only for the `admin` role.
 
-Events are kept for 365 days. The client address is `REMOTE_ADDR` when that address is public. When the peer is a private or loopback address, the address stored is the right-most valid address in `X-Forwarded-For`.
+Events are kept for 5 years. The client address is `REMOTE_ADDR` when that address is public. When the peer is a private or loopback address, the address stored is the right-most valid address in `X-Forwarded-For`.
 
 
 File Modifications
@@ -59,6 +59,6 @@ Table Schema
 * username - (string) - Username of user doing action
 * ip_address - (text) - IP address of action
 * user_agent - (text) - User agent of user
-* timestamp - (big int) - Timestamp of when action happened. Indexed.
+* timestamp - (big int) - Timestamp of when action happened
 * action - (string) - What action happened
 * role - (string) - User's MunkiReport role

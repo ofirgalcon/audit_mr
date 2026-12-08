@@ -3,7 +3,7 @@
 <div class="container">
   <div class="row">
     <div class="col-lg-12">
-        <h3><i class="fa fa-history"></i> <span data-i18n="audit_mr.audit_log"></span></h3>
+        <h3><span data-i18n="audit_mr.audit_log"></span></h3>
         <p id="audit_mr-summary" class="text-muted" style="margin-bottom: 4px;"></p>
         <p class="text-muted" style="margin-bottom: 12px;"><span data-i18n="audit_mr.retention_note"></span></p>
         <div id="audit_mr-filters" style="margin-bottom: 12px;">

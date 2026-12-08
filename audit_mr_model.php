@@ -17,7 +17,7 @@ class Audit_mr_model extends Eloquent
         'role',
     ];
 
-    const RETENTION_DAYS = 365;
+    const RETENTION_DAYS = 1825; // 5 years
 
     const USERNAME_MAX = 254;
 

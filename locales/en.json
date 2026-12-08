@@ -22,6 +22,6 @@
     "reset_filter": "Reset Filter",
     "reset_filter_tooltip": "Show every event",
     "summary_24h": "Last 24 hours: __logins__ logins, __failed__ failed or unauthorized, __logouts__ logouts",
-    "retention_note": "Login events are kept for 365 days.",
+    "retention_note": "Login events are kept for 5 years.",
     "admins_only": "You need to be admin"
 }
